@@ -4,7 +4,7 @@
 An interactive Excel dashboard built as part of my Advanced Data Analytics Training Program at the National Telecommunication Institute (NTI). It tracks sales KPIs and shows revenue dynamics, regional performance and top-selling products.
 
 ## 📸 Preview
-![Sales Performance Dashboard](dashboard.png)
+![Sales Performance Dashboard](dashboard.png.jpeg)
 
 ## 🔑 Key Features
 - **KPIs:** Total Revenue, Total Orders, Quantity Sold, Average
@@ -21,3 +21,5 @@ An interactive Excel dashboard built as part of my Advanced Data Analytics Train
 
 ## 🛠️ Tools
 Microsoft Excel, Pivot Tables, Pivot Charts, Slicers, Timelines
+
+ 
