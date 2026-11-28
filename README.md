@@ -1,29 +1,23 @@
- # 📊 Interactive Sales Performance Dashboard (Excel)
+# 📊 Interactive Sales Performance Dashboard (Excel)
 
 ## 📌 Overview
-This interactive Excel Sales Performance Dashboard was built as part of my **Advanced Data Analytics Training Program** at the **National Telecommunication Institute (NTI)**. 
+An interactive Excel dashboard built as part of my Advanced Data Analytics Training Program at the National Telecommunication Institute (NTI). It tracks sales KPIs and shows revenue dynamics, regional performance and top-selling products.
 
-The main objective is to analyze sales data, track Key Performance Indicators (KPIs), and uncover actionable business insights regarding revenue dynamics, regional performance, and top-selling products.
+## 📸 Preview
+![Sales Performance Dashboard](dashboard.png)
 
----
+## 🔑 Key Features
+- **KPIs:** Total Revenue, Total Orders, Quantity Sold, Average
+- **Temporal analysis:** Revenue by month
+- **Geographical insights:** Revenue by region
+- **Product performance:** Top 5 products and revenue by category
+- **Sales channels:** Channel-wise revenue breakdown
+- **Interactive filtering:** Slicers (Region, Sales Channel, Customer Type, Product Category) and date timelines
 
-## 🔑 Key Features & Business Insights
-* **Key Metrics (KPIs):** Total Revenue, Total Orders, and Quantity Sold.
-* **Temporal Analysis:** Revenue by Month to track growth trends over time.
-* **Geographical Insights:** Revenue distribution across different Regions.
-* **Product Performance:** Top 5 Products by Revenue and Revenue by Product Category.
-* **Sales Channels Analysis:** Channel-wise revenue breakdown.
-* **Interactive Filtering:** Built-in Slicers and Timelines for quick dynamic analysis.
+## 🗂️ Workbook Pages
+- **Dashboard:** KPIs and charts
+- **Summary:** pivot tables behind the charts
+- **Data:** source data
 
----
-
-## 🛠️ Tools & Technologies
-* **Microsoft Excel**
-* **Pivot Tables & Pivot Charts**
-* **Dynamic Slicers & Timelines**
-* **Data Visualization**
-
----
-
-## 👤 Author
-* **Belal Mohamed**
+## 🛠️ Tools
+Microsoft Excel, Pivot Tables, Pivot Charts, Slicers, Timelines
